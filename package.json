@@ -1,0 +1,15 @@
+{
+  "name": "tp-selenium-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TP Selenium - SauceDemo automation scripts (JS + selenium-webdriver)",
+  "type": "module",
+  "scripts": {
+    "login": "node login_and_list_products.js",
+    "checkout": "node add_to_cart_and_checkout.js",
+    "sort": "node sort_products.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.21.0"
+  }
+}
